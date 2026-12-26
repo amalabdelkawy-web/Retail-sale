@@ -2,7 +2,8 @@
 
 End-to-end Power BI project on 1M retail sales rows (2023–2025): Power Query cleaning, a star schema with 1 fact and 4 dimension tables, DAX measures and an interactive dashboard tracking sales, profit, margin, YoY growth and regional, category and store performance.
 
-![Dashboard](images/retail-dashpoard.PNG)
+![Dashboard]<img width="1367" height="682" alt="retail-dashpoard" src="https://github.com/user-attachments/assets/b4a0bb8e-8af4-44a2-aade-74696f1490b8" />
+
 
 ## Dataset
 
@@ -107,8 +108,10 @@ A star schema with one fact table, four dimensions (`customer dim`, `product dim
 
 All filters flow in one direction, from dimension to fact. The inactive ship date relationship can be activated in a measure with `USERELATIONSHIP`.
 
-![Star schema](images/retail-star_schema.PNG)
-![Relationships](images/relation_retail.PNG)
+![Star schema]<img width="793" height="485" alt="retail-star schema" src="https://github.com/user-attachments/assets/108d9996-7ac9-4f49-a315-9aec4876ff11" />
+
+![Relationships]<img width="1042" height="651" alt="relation retail" src="https://github.com/user-attachments/assets/ae7103a0-5beb-4a43-9c57-269ac7759225" />
+
 
 ## 3. DAX measures
 
